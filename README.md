@@ -1,5 +1,21 @@
 # Advent Of Code solutions
 
+<summary><h2>Year 2026</h2></summary>
+<details>
+<summary><h3>Haskell</h3></summary>
+To start navigate to 2026 dir and run following:
+
+```
+runghc main.hs --day %DAY_NUMBER%
+```
+
+<details>
+<summary><h4>Days</h4></summary>
+
+* [Day 1](2026/day1)
+</details>
+</details>
+
 <summary><h2>Year 2025</h2></summary>
 <details>
 <summary><h3>Zig</h3></summary>
