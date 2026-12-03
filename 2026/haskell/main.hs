@@ -2,6 +2,7 @@ module Main (main) where
 
 import qualified Day1.Solution as Day1
 import qualified Day2.Solution as Day2
+import qualified Day3.Solution as Day3
 
 import System.Environment (getArgs)
 
@@ -12,5 +13,6 @@ main = do
         ["--day", day] -> case day of
             "1" -> Day1.run
             "2" -> Day2.run
+            "3" -> Day3.run
             _   -> putStrLn $ "Unknown day " ++ day
         _ -> putStrLn "Usage: --day <day_number>"
