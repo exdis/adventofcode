@@ -12,9 +12,9 @@ runghc main.hs --day %DAY_NUMBER%
 <details>
 <summary><h4>Days</h4></summary>
 
-* [Day 1](2026/haskell/day1)
-* [Day 2](2026/haskell/day2)
-* [Day 3](2026/haskell/day3)
+* [Day 1](2026/haskell/Day1)
+* [Day 2](2026/haskell/Day2)
+* [Day 3](2026/haskell/Day3)
 </details>
 </details>
 
