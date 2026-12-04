@@ -26,7 +26,7 @@ rearrange command = sortOn (\c -> elemIndex c "rvbgyo") command
 
 run :: IO ()
 run = do
-    input <- readFile "./day2/input.txt"
+    input <- readFile "./Day2/input.txt"
     let command = NE.head <$> (NE.nonEmpty . lines $ input)
     let part1 = processInput1 <$> command
     let part2 = processInput2 <$> command

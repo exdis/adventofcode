@@ -56,7 +56,7 @@ part2 input grid =
 
 run :: IO ()
 run = do
-    input <- readFile "./day3/input.txt"
+    input <- readFile "./Day3/input.txt"
     let grid = Map.fromList [((x, y), c) | (y, line) <- zip [0..] (lines input), (x, c) <- zip [0..] line]
     let squares = part1 input grid
     let rotatedSquares = part2 input grid

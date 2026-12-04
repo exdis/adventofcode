@@ -6,7 +6,7 @@ import Data.Ord (Down(..))
 
 run :: IO ()
 run = do
-    input <- readFile "./day1/input.txt"
+    input <- readFile "./Day1/input.txt"
     let numbers = map read (lines input) :: [Int]
     let groupedNumbers = NE.group . sort $ numbers
     let mostFrequent = map NE.head (sortOn (Down . NE.length) groupedNumbers)
