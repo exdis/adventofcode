@@ -18,6 +18,7 @@ runghc main.hs --day %DAY_NUMBER%
 * [Day 4](2026/haskell/Day4)
 * [Day 5](2026/haskell/Day5)
 * [Day 6](2026/haskell/Day6)
+* [Day 7](2026/haskell/Day7)
 </details>
 </details>
 
