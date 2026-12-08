@@ -7,6 +7,7 @@ import qualified Day4.Solution as Day4
 import qualified Day5.Solution as Day5
 import qualified Day6.Solution as Day6
 import qualified Day7.Solution as Day7
+import qualified Day8.Solution as Day8
 
 import System.Environment (getArgs)
 
@@ -22,5 +23,6 @@ main = do
             "5" -> Day5.run
             "6" -> Day6.run
             "7" -> Day7.run
+            "8" -> Day8.run
             _   -> putStrLn $ "Unknown day " ++ day
         _ -> putStrLn "Usage: --day <day_number>"
